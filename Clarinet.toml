@@ -30,6 +30,11 @@ path = 'contracts/donation-scheduler.clar'
 clarity_version = 3
 epoch = 3.1
 
+[contracts.donor-referral]
+path = 'contracts/donor-referral.clar'
+clarity_version = 3
+epoch = 3.1
+
 [repl.analysis]
 passes = ['check_checker']
 
